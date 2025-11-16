@@ -1,0 +1,14 @@
+C:\Users\Hanf\RiderProjects\IPR1_OOP\IPR1_OOP\bin\Debug\net9.0\IPR1_OOP.exe
+C:\Users\Hanf\RiderProjects\IPR1_OOP\IPR1_OOP\bin\Debug\net9.0\IPR1_OOP.deps.json
+C:\Users\Hanf\RiderProjects\IPR1_OOP\IPR1_OOP\bin\Debug\net9.0\IPR1_OOP.runtimeconfig.json
+C:\Users\Hanf\RiderProjects\IPR1_OOP\IPR1_OOP\bin\Debug\net9.0\IPR1_OOP.dll
+C:\Users\Hanf\RiderProjects\IPR1_OOP\IPR1_OOP\bin\Debug\net9.0\IPR1_OOP.pdb
+C:\Users\Hanf\RiderProjects\IPR1_OOP\IPR1_OOP\obj\Debug\net9.0\IPR1_OOP.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Hanf\RiderProjects\IPR1_OOP\IPR1_OOP\obj\Debug\net9.0\IPR1_OOP.AssemblyInfoInputs.cache
+C:\Users\Hanf\RiderProjects\IPR1_OOP\IPR1_OOP\obj\Debug\net9.0\IPR1_OOP.AssemblyInfo.cs
+C:\Users\Hanf\RiderProjects\IPR1_OOP\IPR1_OOP\obj\Debug\net9.0\IPR1_OOP.csproj.CoreCompileInputs.cache
+C:\Users\Hanf\RiderProjects\IPR1_OOP\IPR1_OOP\obj\Debug\net9.0\IPR1_OOP.dll
+C:\Users\Hanf\RiderProjects\IPR1_OOP\IPR1_OOP\obj\Debug\net9.0\refint\IPR1_OOP.dll
+C:\Users\Hanf\RiderProjects\IPR1_OOP\IPR1_OOP\obj\Debug\net9.0\IPR1_OOP.pdb
+C:\Users\Hanf\RiderProjects\IPR1_OOP\IPR1_OOP\obj\Debug\net9.0\IPR1_OOP.genruntimeconfig.cache
+C:\Users\Hanf\RiderProjects\IPR1_OOP\IPR1_OOP\obj\Debug\net9.0\ref\IPR1_OOP.dll
